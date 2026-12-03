@@ -1,0 +1,11 @@
+cat > .gitignore <<'EOF'
+*.o
+*.exe
+*.out
+main
+test_bit_utils
+test_sanitized
+core
+core.*
+build/
+EOF
